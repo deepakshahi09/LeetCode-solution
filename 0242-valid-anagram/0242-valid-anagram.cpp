@@ -5,9 +5,11 @@ public:
             return false;
         }
         int freq[26] = {0};
-        for(int i=0;i<s.size();i++){
-            freq[s[i] -'a']++;
-            freq[t[i] -'a']--;
+        for(char ch : s){
+            freq[ch -'a']++;
+        }
+        for(char ch : t){
+            freq[ch -'a']--;
         }
         for(int i=0;i<26;i++){
             if(freq[i] != 0){
