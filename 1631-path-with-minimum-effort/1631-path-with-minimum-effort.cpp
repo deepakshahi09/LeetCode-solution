@@ -1,36 +1,43 @@
 class Solution {
 public:
-    int minimumEffortPath(vector<vector<int>>& heights) {
-        int n = heights.size();
-        int m = heights[0].size();
-        vector<vector<int>>deist(n,vector<int>(m,1e9));
+    int minimumEffortPath(vector<vector<int>>& he) {
+        int n = he.size();
+        int m = he[0].size();
+        vector<vector<int>>dist(n,vector<int>(m,INT_MAX));
         priority_queue<
-        pair<int,pair<int,int>>,vector<pair<int,pair<int,int>>>,greater<pair<int,pair<int,int>>>>pq;
-        int delrow[] = {0,1,0,-1};
-        int delcol[] = {-1,0,1,0};
+            pair<int,pair<int,int>>,
+            vector<pair<int,pair<int,int>>>,
+            greater<pair<int,pair<int,int>>>
+        >pq;
         pq.push({0,{0,0}});
+        dist[0][0]= 0;
+        int delcol[] = {-1,0,1,0};
+        int delrow[] = {0,1,0,-1};
+
         while(!pq.empty()){
-            int dist = pq.top().first;
+            int dis = pq.top().first;
             int row = pq.top().second.first;
             int col = pq.top().second.second;
             pq.pop();
-            if(row==n-1 && col == m-1){
-                return dist;
+
+            if(row == n-1 && col == m-1){
+                return dis;
             }
             for(int i=0;i<4;i++){
                 int nrow = row+delrow[i];
                 int ncol = col+delcol[i];
 
-                if(nrow >= 0 && nrow < n && ncol>= 0 && ncol < m){
-                    int eff = max(dist, abs(heights[row][col] - heights[nrow][ncol]));
-                    if(eff < deist[nrow][ncol]){
-                        deist[nrow][ncol] = eff;
+                if(nrow<n && nrow >=0 && ncol < m && ncol >=0){
+                    int eff = max(dis,abs(he[row][col] - he[nrow][ncol]));
+                    if(eff < dist[nrow][ncol]){
+                        dist[nrow][ncol] = eff;
                         pq.push({eff,{nrow,ncol}});
                     }
                 }
+
             }
         }
-        return -1;
-       
+        return 0;
+
     }
 };
