@@ -3,13 +3,12 @@ class Solution {
         int ans = 0;
         for(int i=0;i<s.length();i++){
             char ch = s.charAt(i);
-            char chp = ' ';
+            char chu = ' ';
             if(i<s.length()-1){
-                chp = s.charAt(i+1);
+                chu = s.charAt(i+1);
             }
-            
             if(ch == 'I'){
-                if(chp == 'V' || chp == 'X'){
+                if(chu == 'X' || chu == 'V'){
                     ans-=1;
                 }
                 else{
@@ -20,7 +19,7 @@ class Solution {
                 ans+=5;
             }
             else if(ch == 'X'){
-                if(chp == 'L' || chp == 'C'){
+                if(chu == 'L' || chu == 'C'){
                     ans-=10;
                 }
                 else{
@@ -31,17 +30,17 @@ class Solution {
                 ans+=50;
             }
             else if(ch == 'C'){
-                if(chp == 'M' || chp == 'D'){
+                if(chu=='M' || chu == 'D'){
                     ans-=100;
                 }
                 else{
                     ans+=100;
                 }
             }
-            else if(ch == 'D'){
+            else if(ch=='D'){
                 ans+=500;
             }
-            else if(ch== 'M'){
+            else if(ch == 'M'){
                 ans+=1000;
             }
         }
