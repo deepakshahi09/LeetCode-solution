@@ -196,6 +196,7 @@ Collection of LeetCode questions to ace the coding interview! - Created using [L
 | [0014-longest-common-prefix](https://github.com/deepakshahi09/LeetCode-solution/tree/master/0014-longest-common-prefix) |
 | [0056-merge-intervals](https://github.com/deepakshahi09/LeetCode-solution/tree/master/0056-merge-intervals) |
 | [0066-plus-one](https://github.com/deepakshahi09/LeetCode-solution/tree/master/0066-plus-one) |
+| [0074-search-a-2d-matrix](https://github.com/deepakshahi09/LeetCode-solution/tree/master/0074-search-a-2d-matrix) |
 | [0085-maximal-rectangle](https://github.com/deepakshahi09/LeetCode-solution/tree/master/0085-maximal-rectangle) |
 | [0106-construct-binary-tree-from-inorder-and-postorder-traversal](https://github.com/deepakshahi09/LeetCode-solution/tree/master/0106-construct-binary-tree-from-inorder-and-postorder-traversal) |
 | [0108-convert-sorted-array-to-binary-search-tree](https://github.com/deepakshahi09/LeetCode-solution/tree/master/0108-convert-sorted-array-to-binary-search-tree) |
@@ -265,6 +266,7 @@ Collection of LeetCode questions to ace the coding interview! - Created using [L
 |  |
 | ------- |
 | [0069-sqrtx](https://github.com/deepakshahi09/LeetCode-solution/tree/master/0069-sqrtx) |
+| [0074-search-a-2d-matrix](https://github.com/deepakshahi09/LeetCode-solution/tree/master/0074-search-a-2d-matrix) |
 | [0098-validate-binary-search-tree](https://github.com/deepakshahi09/LeetCode-solution/tree/master/0098-validate-binary-search-tree) |
 | [0099-recover-binary-search-tree](https://github.com/deepakshahi09/LeetCode-solution/tree/master/0099-recover-binary-search-tree) |
 | [0108-convert-sorted-array-to-binary-search-tree](https://github.com/deepakshahi09/LeetCode-solution/tree/master/0108-convert-sorted-array-to-binary-search-tree) |
@@ -568,6 +570,7 @@ Collection of LeetCode questions to ace the coding interview! - Created using [L
 ## Matrix
 |  |
 | ------- |
+| [0074-search-a-2d-matrix](https://github.com/deepakshahi09/LeetCode-solution/tree/master/0074-search-a-2d-matrix) |
 | [0085-maximal-rectangle](https://github.com/deepakshahi09/LeetCode-solution/tree/master/0085-maximal-rectangle) |
 | [0130-surrounded-regions](https://github.com/deepakshahi09/LeetCode-solution/tree/master/0130-surrounded-regions) |
 | [0200-number-of-islands](https://github.com/deepakshahi09/LeetCode-solution/tree/master/0200-number-of-islands) |
